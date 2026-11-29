@@ -1,8 +1,8 @@
 {
   "user": "gour4v97",
-  "generated_at": "2026-11-28T14:13:40.921630+00:00",
-  "total_commits": 447,
-  "active_days": 23,
+  "generated_at": "2026-11-29T12:50:17.673918+00:00",
+  "total_commits": 458,
+  "active_days": 24,
   "months": [
     {
       "month": "2025-12",
@@ -50,14 +50,14 @@
     },
     {
       "month": "2026-11",
-      "commits": 415
+      "commits": 426
     }
   ],
   "languages": {
-    "TypeScript": 71867,
-    "Python": 1538076,
-    "HTML": 36623,
-    "CSS": 55502,
+    "Python": 1868139,
+    "TypeScript": 100752,
+    "CSS": 56792,
+    "HTML": 36919,
     "PowerShell": 21872,
     "Inno Setup": 1366,
     "Batchfile": 2551,
@@ -79,17 +79,17 @@
   "projects": [
     {
       "name": "DropFix",
-      "description": "",
-      "language": "TypeScript",
+      "description": "DropFix \u2014 hackathon prototype: voice-first civic water-leak reporting in English, Tamil & Hindi. Demo only, not a real government service.",
+      "language": "Python",
       "languages": {
-        "TypeScript": 71867,
-        "Python": 68917,
-        "HTML": 727,
-        "CSS": 127
+        "Python": 398980,
+        "TypeScript": 100752,
+        "CSS": 1417,
+        "HTML": 1023
       },
-      "commits": 12,
+      "commits": 23,
       "created": "2026-11-28",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "url": "https://github.com/gour4v97/DropFix"
     },
     {
