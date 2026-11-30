@@ -2,7 +2,7 @@ name: Refresh Profile Telemetry
 
 on:
   schedule:
-    - cron: "30 5 * * 1"
+    - cron: "30 5 */3 * *"
   workflow_dispatch:
 
 permissions:
@@ -27,13 +27,13 @@ jobs:
       - name: Commit refreshed assets
         run: |
               git fetch origin main
-              if git diff --quiet origin/main -- assets/; then
-                echo "Panels already up to date on origin/main."
+              if git diff --quiet origin/main -- assets/ README.md; then
+                echo "Panels and README already up to date on origin/main."
                 exit 0
               fi
               git config user.name "github-actions[bot]"
               git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-              git add assets/profile-activity-light.svg assets/profile-activity-dark.svg assets/profile-stack-light.svg assets/profile-stack-dark.svg assets/profile-telemetry.json
+              git add assets/profile-activity-light.svg assets/profile-activity-dark.svg assets/profile-stack-light.svg assets/profile-stack-dark.svg assets/profile-telemetry.json README.md
               git commit -m "chore: refresh profile telemetry"
               git pull --rebase origin "${GITHUB_REF_NAME:-main}"
               git push

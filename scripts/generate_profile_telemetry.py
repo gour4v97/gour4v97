@@ -290,6 +290,30 @@ def stack_svg(theme_name, projects, lang_bytes, private):
 """
 
 
+def update_readme(projects, private, total_commits):
+    readme = ROOT / "README.md"
+    if not readme.exists():
+        return
+    text = readme.read_text(encoding="utf-8")
+    start_tag, end_tag = "<!-- AUTO-REPOS:START -->", "<!-- AUTO-REPOS:END -->"
+    if start_tag not in text or end_tag not in text:
+        return
+    lines = [
+        f"- [{p['name']}]({p['url']}) — {p['description'] or 'Public repository'} "
+        f"(`{p['language'] or 'Code'}`, {p['commits']} commits, pushed {p['pushed']})"
+        for p in sorted(projects, key=lambda x: x["pushed"], reverse=True)
+    ]
+    if private["count"]:
+        lines.append(
+            f"- **Private repositories** — {private['count']} repos · {private['commits']} commits "
+            f"(included in total activity: {total_commits} commits)"
+        )
+    block = f"{start_tag}\n" + "\n".join(lines) + f"\n{end_tag}"
+    pre, rest = text.split(start_tag, 1)
+    _, post = rest.split(end_tag, 1)
+    readme.write_text(pre + block + post, encoding="utf-8")
+
+
 def main():
     projects, dates, lang_bytes, private = collect()
     now = datetime.now(timezone.utc)
@@ -321,6 +345,7 @@ def main():
     }
     (ASSETS / "profile-telemetry.json").write_text(
         json.dumps(telemetry, indent=2), encoding="utf-8")
+    update_readme(projects, private, len(dates))
     print(f"{len(dates)} commits ({private['commits']} private), "
           f"{len(projects)} public + {private['count']} private projects, "
           f"languages={dict(lang_bytes)}")

@@ -40,6 +40,18 @@ Built with: JavaScript · Manifest V3 · Open-Meteo
 A smart dock for Windows 10/11: 28 live widgets — calendar, media, weather, GitHub, Stripe, screen time — in a glass dock that can stand in for the taskbar, with an Alt+Space launcher and a theme engine. No account, no telemetry; everything runs locally.
 Built with: Python · PySide6 · Windows API
 
+## All repositories (auto-synced every 3 days)
+
+<!-- AUTO-REPOS:START -->
+- [portfolio](https://github.com/gour4v97/portfolio) — Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub. (`HTML`, 2 commits, pushed 2026-11-30)
+- [DropFix](https://github.com/gour4v97/DropFix) — DropFix — hackathon prototype: voice-first civic water-leak reporting in English, Tamil & Hindi. Demo only, not a real government service. (`Python`, 23 commits, pushed 2026-11-30)
+- [windowbar](https://github.com/gour4v97/windowbar) — Windows Bar: A smart dock for Windows 10/11 in Python (PySide6): 28 live widgets, calendar, media, Stripe, screen time, glass effect. No account, no telemetry (`Python`, 292 commits, pushed 2026-11-27)
+- [glasstab](https://github.com/gour4v97/glasstab) — Comet-style glassmorphism New Tab for Brave/Chrome — AI-first search, frosted glass cards, quick links, weather, deep customization. (`JavaScript`, 21 commits, pushed 2026-11-27)
+- [remi](https://github.com/gour4v97/remi) — Remi Suite — two Windows voice apps in pure Python: push-to-talk dictation and a voice-controlled browser over CDP. English/Hindi/Hinglish, fully local Whisper transcription. (`Python`, 59 commits, pushed 2026-11-27)
+- [3d-cardiovascular-risk-explorer](https://github.com/gour4v97/3d-cardiovascular-risk-explorer) — Educational ML prototype — 3D coronary viewer with FastAPI + SHAP explanations estimating CAD/LAD/LCX/RCA stenosis likelihood from 54 clinical features. Not a diagnostic device. (`Python`, 33 commits, pushed 2026-11-27)
+- **Private repositories** — 5 repos · 30 commits (included in total activity: 460 commits)
+<!-- AUTO-REPOS:END -->
+
 ## What I work with
 
 Python · pandas · NumPy · scikit-learn · FastAPI · PySide6 · JavaScript · HTML/CSS · Three.js · Whisper (whisper.cpp) · Ollama · Chrome DevTools Protocol · Git/GitHub
