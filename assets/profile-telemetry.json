@@ -1,13 +1,9 @@
 {
   "user": "gour4v97",
-  "generated_at": "2026-11-30T06:01:20.127422+00:00",
-  "total_commits": 460,
-  "active_days": 25,
+  "generated_at": "2026-12-02T00:11:39.794839+00:00",
+  "total_commits": 485,
+  "active_days": 26,
   "months": [
-    {
-      "month": "2025-12",
-      "commits": 0
-    },
     {
       "month": "2026-01",
       "commits": 0
@@ -50,18 +46,23 @@
     },
     {
       "month": "2026-11",
-      "commits": 428
+      "commits": 447
+    },
+    {
+      "month": "2026-12",
+      "commits": 6
     }
   ],
   "languages": {
-    "HTML": 126853,
-    "Python": 1871076,
-    "TypeScript": 100752,
-    "CSS": 56792,
+    "HTML": 128462,
+    "Python": 1913342,
+    "TypeScript": 303165,
+    "CSS": 61559,
     "PowerShell": 21872,
-    "Inno Setup": 1366,
-    "Batchfile": 2551,
-    "JavaScript": 194557,
+    "Inno Setup": 3129,
+    "Batchfile": 3739,
+    "JavaScript": 194597,
+    "Svelte": 157511,
     "Shell": 240291,
     "Makefile": 1144,
     "Dockerfile": 218,
@@ -72,20 +73,37 @@
     "GLSL": 383781,
     "CMake": 170991,
     "Objective-C": 120774,
-    "Svelte": 153576,
     "QML": 14705,
     "C#": 86644
   },
   "projects": [
     {
+      "name": "remii",
+      "description": "remii",
+      "language": "Python",
+      "languages": {
+        "Python": 146003,
+        "Svelte": 76752,
+        "JavaScript": 58456,
+        "CSS": 11756,
+        "HTML": 3407,
+        "Inno Setup": 1763,
+        "Batchfile": 1188
+      },
+      "commits": 23,
+      "created": "2026-11-01",
+      "pushed": "2026-12-01",
+      "url": "https://github.com/gour4v97/remii"
+    },
+    {
       "name": "portfolio",
       "description": "Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub.",
       "language": "HTML",
       "languages": {
-        "HTML": 89934,
+        "HTML": 89961,
         "Python": 2937
       },
-      "commits": 2,
+      "commits": 3,
       "created": "2026-11-30",
       "pushed": "2026-11-30",
       "url": "https://github.com/gour4v97/portfolio"
@@ -170,6 +188,6 @@
   ],
   "private_projects": {
     "count": 5,
-    "commits": 30
+    "commits": 31
   }
 }
