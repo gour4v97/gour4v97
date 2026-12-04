@@ -1,8 +1,8 @@
 {
   "user": "gour4v97",
-  "generated_at": "2026-12-02T00:11:39.794839+00:00",
-  "total_commits": 485,
-  "active_days": 26,
+  "generated_at": "2026-12-04T14:03:55.739358+00:00",
+  "total_commits": 513,
+  "active_days": 28,
   "months": [
     {
       "month": "2026-01",
@@ -46,16 +46,16 @@
     },
     {
       "month": "2026-11",
-      "commits": 447
+      "commits": 444
     },
     {
       "month": "2026-12",
-      "commits": 6
+      "commits": 37
     }
   ],
   "languages": {
-    "HTML": 128462,
-    "Python": 1913342,
+    "HTML": 570728,
+    "Python": 1910405,
     "TypeScript": 303165,
     "CSS": 61559,
     "PowerShell": 21872,
@@ -78,6 +78,18 @@
   },
   "projects": [
     {
+      "name": "portfolio",
+      "description": "Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub.",
+      "language": "HTML",
+      "languages": {
+        "HTML": 532227
+      },
+      "commits": 29,
+      "created": "2026-11-30",
+      "pushed": "2026-12-04",
+      "url": "https://github.com/gour4v97/portfolio"
+    },
+    {
       "name": "remii",
       "description": "remii",
       "language": "Python",
@@ -90,23 +102,10 @@
         "Inno Setup": 1763,
         "Batchfile": 1188
       },
-      "commits": 23,
+      "commits": 24,
       "created": "2026-11-01",
-      "pushed": "2026-12-01",
+      "pushed": "2026-12-03",
       "url": "https://github.com/gour4v97/remii"
-    },
-    {
-      "name": "portfolio",
-      "description": "Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub.",
-      "language": "HTML",
-      "languages": {
-        "HTML": 89961,
-        "Python": 2937
-      },
-      "commits": 3,
-      "created": "2026-11-30",
-      "pushed": "2026-11-30",
-      "url": "https://github.com/gour4v97/portfolio"
     },
     {
       "name": "DropFix",
@@ -188,6 +187,6 @@
   ],
   "private_projects": {
     "count": 5,
-    "commits": 31
+    "commits": 32
   }
 }
