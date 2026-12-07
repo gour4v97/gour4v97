@@ -1,8 +1,8 @@
 {
   "user": "gour4v97",
-  "generated_at": "2026-12-04T14:03:55.739358+00:00",
-  "total_commits": 513,
-  "active_days": 28,
+  "generated_at": "2026-12-07T17:26:15.090064+00:00",
+  "total_commits": 521,
+  "active_days": 31,
   "months": [
     {
       "month": "2026-01",
@@ -50,19 +50,19 @@
     },
     {
       "month": "2026-12",
-      "commits": 37
+      "commits": 45
     }
   ],
   "languages": {
-    "HTML": 570728,
-    "Python": 1910405,
-    "TypeScript": 303165,
-    "CSS": 61559,
+    "HTML": 2001482,
+    "Python": 1910495,
+    "TypeScript": 321289,
+    "CSS": 82387,
     "PowerShell": 21872,
-    "Inno Setup": 3129,
-    "Batchfile": 3739,
-    "JavaScript": 194597,
-    "Svelte": 157511,
+    "Inno Setup": 3153,
+    "Batchfile": 3747,
+    "JavaScript": 210344,
+    "Svelte": 164461,
     "Shell": 240291,
     "Makefile": 1144,
     "Dockerfile": 218,
@@ -78,6 +78,25 @@
   },
   "projects": [
     {
+      "name": "remii",
+      "description": "Voice flow ",
+      "language": "HTML",
+      "languages": {
+        "HTML": 1434161,
+        "Python": 146093,
+        "Svelte": 83702,
+        "JavaScript": 74203,
+        "CSS": 32584,
+        "TypeScript": 18124,
+        "Inno Setup": 1787,
+        "Batchfile": 1196
+      },
+      "commits": 31,
+      "created": "2026-11-01",
+      "pushed": "2026-12-07",
+      "url": "https://github.com/gour4v97/remii"
+    },
+    {
       "name": "portfolio",
       "description": "Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub.",
       "language": "HTML",
@@ -88,24 +107,6 @@
       "created": "2026-11-30",
       "pushed": "2026-12-04",
       "url": "https://github.com/gour4v97/portfolio"
-    },
-    {
-      "name": "remii",
-      "description": "remii",
-      "language": "Python",
-      "languages": {
-        "Python": 146003,
-        "Svelte": 76752,
-        "JavaScript": 58456,
-        "CSS": 11756,
-        "HTML": 3407,
-        "Inno Setup": 1763,
-        "Batchfile": 1188
-      },
-      "commits": 24,
-      "created": "2026-11-01",
-      "pushed": "2026-12-03",
-      "url": "https://github.com/gour4v97/remii"
     },
     {
       "name": "DropFix",
@@ -187,6 +188,6 @@
   ],
   "private_projects": {
     "count": 5,
-    "commits": 32
+    "commits": 33
   }
 }
