@@ -43,14 +43,15 @@ Built with: Python · PySide6 · Windows API
 ## All repositories (auto-synced every 3 days)
 
 <!-- AUTO-REPOS:START -->
+- [Dock](https://github.com/gour4v97/Dock) — Public repository (`Svelte`, 16 commits, pushed 2026-12-10)
+- [portfolio](https://github.com/gour4v97/portfolio) — Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub. (`HTML`, 32 commits, pushed 2026-12-10)
+- [glasstab](https://github.com/gour4v97/glasstab) — Comet-style glassmorphism New Tab for Brave/Chrome — AI-first search, frosted glass cards, quick links, weather, deep customization. (`JavaScript`, 27 commits, pushed 2026-12-09)
 - [remii](https://github.com/gour4v97/remii) — Voice flow  (`HTML`, 31 commits, pushed 2026-12-07)
-- [portfolio](https://github.com/gour4v97/portfolio) — Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub. (`HTML`, 29 commits, pushed 2026-12-04)
 - [DropFix](https://github.com/gour4v97/DropFix) — DropFix — hackathon prototype: voice-first civic water-leak reporting in English, Tamil & Hindi. Demo only, not a real government service. (`Python`, 23 commits, pushed 2026-11-30)
 - [windowbar](https://github.com/gour4v97/windowbar) — Windows Bar: A smart dock for Windows 10/11 in Python (PySide6): 28 live widgets, calendar, media, Stripe, screen time, glass effect. No account, no telemetry (`Python`, 292 commits, pushed 2026-11-27)
-- [glasstab](https://github.com/gour4v97/glasstab) — Comet-style glassmorphism New Tab for Brave/Chrome — AI-first search, frosted glass cards, quick links, weather, deep customization. (`JavaScript`, 21 commits, pushed 2026-11-27)
 - [remi](https://github.com/gour4v97/remi) — Remi Suite — two Windows voice apps in pure Python: push-to-talk dictation and a voice-controlled browser over CDP. English/Hindi/Hinglish, fully local Whisper transcription. (`Python`, 59 commits, pushed 2026-11-27)
 - [3d-cardiovascular-risk-explorer](https://github.com/gour4v97/3d-cardiovascular-risk-explorer) — Educational ML prototype — 3D coronary viewer with FastAPI + SHAP explanations estimating CAD/LAD/LCX/RCA stenosis likelihood from 54 clinical features. Not a diagnostic device. (`Python`, 33 commits, pushed 2026-11-27)
-- **Private repositories** — 5 repos · 33 commits (included in total activity: 521 commits)
+- **Private repositories** — 5 repos · 33 commits (included in total activity: 546 commits)
 <!-- AUTO-REPOS:END -->
 
 ## What I work with

@@ -1,8 +1,8 @@
 {
   "user": "gour4v97",
-  "generated_at": "2026-12-07T17:26:15.090064+00:00",
-  "total_commits": 521,
-  "active_days": 31,
+  "generated_at": "2026-12-10T21:12:50.337369+00:00",
+  "total_commits": 546,
+  "active_days": 33,
   "months": [
     {
       "month": "2026-01",
@@ -50,23 +50,23 @@
     },
     {
       "month": "2026-12",
-      "commits": 45
+      "commits": 70
     }
   ],
   "languages": {
-    "HTML": 2001482,
+    "Svelte": 221952,
+    "TypeScript": 345631,
+    "Rust": 7733457,
+    "HTML": 2015520,
+    "CSS": 273310,
     "Python": 1910495,
-    "TypeScript": 321289,
-    "CSS": 82387,
     "PowerShell": 21872,
     "Inno Setup": 3153,
     "Batchfile": 3747,
-    "JavaScript": 210344,
-    "Svelte": 164461,
+    "JavaScript": 694695,
     "Shell": 240291,
     "Makefile": 1144,
     "Dockerfile": 218,
-    "Rust": 7719894,
     "C++": 5949674,
     "C": 2155898,
     "Metal": 641954,
@@ -77,6 +77,49 @@
     "C#": 86644
   },
   "projects": [
+    {
+      "name": "Dock",
+      "description": "",
+      "language": "Svelte",
+      "languages": {
+        "Svelte": 57491,
+        "TypeScript": 24342,
+        "Rust": 13563,
+        "HTML": 1538,
+        "CSS": 610
+      },
+      "commits": 16,
+      "created": "2026-12-09",
+      "pushed": "2026-12-10",
+      "url": "https://github.com/gour4v97/Dock"
+    },
+    {
+      "name": "portfolio",
+      "description": "Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub.",
+      "language": "HTML",
+      "languages": {
+        "HTML": 532227
+      },
+      "commits": 32,
+      "created": "2026-11-30",
+      "pushed": "2026-12-10",
+      "url": "https://github.com/gour4v97/portfolio"
+    },
+    {
+      "name": "glasstab",
+      "description": "Comet-style glassmorphism New Tab for Brave/Chrome \u2014 AI-first search, frosted glass cards, quick links, weather, deep customization.",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 531761,
+        "CSS": 208533,
+        "HTML": 18212,
+        "PowerShell": 4348
+      },
+      "commits": 27,
+      "created": "2026-11-01",
+      "pushed": "2026-12-09",
+      "url": "https://github.com/gour4v97/glasstab"
+    },
     {
       "name": "remii",
       "description": "Voice flow ",
@@ -95,18 +138,6 @@
       "created": "2026-11-01",
       "pushed": "2026-12-07",
       "url": "https://github.com/gour4v97/remii"
-    },
-    {
-      "name": "portfolio",
-      "description": "Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub.",
-      "language": "HTML",
-      "languages": {
-        "HTML": 532227
-      },
-      "commits": 29,
-      "created": "2026-11-30",
-      "pushed": "2026-12-04",
-      "url": "https://github.com/gour4v97/portfolio"
     },
     {
       "name": "DropFix",
@@ -137,21 +168,6 @@
       "created": "2026-11-04",
       "pushed": "2026-11-27",
       "url": "https://github.com/gour4v97/windowbar"
-    },
-    {
-      "name": "glasstab",
-      "description": "Comet-style glassmorphism New Tab for Brave/Chrome \u2014 AI-first search, frosted glass cards, quick links, weather, deep customization.",
-      "language": "JavaScript",
-      "languages": {
-        "JavaScript": 47410,
-        "CSS": 18220,
-        "HTML": 5712,
-        "PowerShell": 4348
-      },
-      "commits": 21,
-      "created": "2026-11-01",
-      "pushed": "2026-11-27",
-      "url": "https://github.com/gour4v97/glasstab"
     },
     {
       "name": "remi",
