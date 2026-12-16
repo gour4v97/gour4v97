@@ -1,8 +1,8 @@
 {
   "user": "gour4v97",
-  "generated_at": "2026-12-13T20:13:23.361015+00:00",
-  "total_commits": 548,
-  "active_days": 34,
+  "generated_at": "2026-12-16T16:14:55.958113+00:00",
+  "total_commits": 585,
+  "active_days": 35,
   "months": [
     {
       "month": "2026-01",
@@ -50,15 +50,15 @@
     },
     {
       "month": "2026-12",
-      "commits": 72
+      "commits": 109
     }
   ],
   "languages": {
-    "Svelte": 221952,
-    "TypeScript": 345631,
-    "Rust": 7733457,
-    "HTML": 2015520,
-    "CSS": 273310,
+    "Svelte": 339019,
+    "Rust": 7780008,
+    "TypeScript": 368289,
+    "CSS": 276069,
+    "HTML": 2015831,
     "Python": 1910495,
     "PowerShell": 21872,
     "Inno Setup": 3153,
@@ -82,15 +82,15 @@
       "description": "",
       "language": "Svelte",
       "languages": {
-        "Svelte": 57491,
-        "TypeScript": 24342,
-        "Rust": 13563,
-        "HTML": 1538,
-        "CSS": 610
+        "Svelte": 174558,
+        "Rust": 60114,
+        "TypeScript": 47000,
+        "CSS": 3369,
+        "HTML": 1849
       },
-      "commits": 18,
+      "commits": 55,
       "created": "2026-12-09",
-      "pushed": "2026-12-11",
+      "pushed": "2026-12-16",
       "url": "https://github.com/gour4v97/Dock"
     },
     {
