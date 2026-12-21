@@ -1,28 +1,20 @@
 #!/usr/bin/env python3
 """Generate the profile telemetry SVGs (activity + stack, light and dark).
 
-Data comes from the public GitHub API for USER's repositories: commit
-timestamps, languages and repo metadata. Writes:
-  assets/profile-activity-light.svg / profile-activity-dark.svg
-  assets/profile-stack-light.svg    / profile-stack-dark.svg
-  assets/profile-telemetry.json
+Data comes from the GitHub API: commit timestamps, languages and repo
+metadata. Writes the four SVGs and profile-telemetry.json under assets/,
+and refreshes the AUTO-REPOS block in README.md.
 
-Private repositories are included in the totals when a personal access
-token with repo scope is available as PROFILE_TELEMETRY_TOKEN or
-GH_TOKEN (the refresh workflow passes the PROFILE_TELEMETRY_TOKEN
-secret as GH_TOKEN).
-Private repos are NEVER named in any output: their commits and language
-bytes feed the totals, and the stack panel shows them only as one
-aggregate "Private projects" row with no names, descriptions or links.
-Without that token the script falls back to public repositories only,
-using GH_TOKEN or GITHUB_TOKEN when present (the refresh workflow
-provides one); unauthenticated runs also work for public data, just
-with lower rate limits.
+Private repositories count toward the totals only when a repo-scope PAT
+is available (PROFILE_TELEMETRY_TOKEN, or GH_TOKEN as the refresh
+workflow passes the secret). Private repos are never named in any
+output: one aggregate "Private projects" row, no names or links.
+Without a PAT the script uses public repositories only.
 """
 import json
 import os
 import urllib.request
-from collections import Counter, defaultdict
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -54,10 +46,8 @@ THEMES = {
 
 
 def token():
-    # PROFILE_TELEMETRY_TOKEN is a PAT with repo scope: the only token
-    # that can see private repositories. GH_TOKEN / GITHUB_TOKEN (the
-    # workflow's default token) can only see public repositories, and
-    # /user/repos as the Actions bot would not list the user's repos.
+    # PROFILE_TELEMETRY_TOKEN is a repo-scope PAT, the only token that
+    # can see private repositories; the workflow's default token cannot.
     return (os.environ.get("PROFILE_TELEMETRY_TOKEN")
             or os.environ.get("GH_TOKEN")
             or os.environ.get("GITHUB_TOKEN"))
@@ -75,13 +65,10 @@ def api(path):
 
 
 def collect():
-    # Public repos are always listed through the public endpoint.
-    # When a PAT is available (PROFILE_TELEMETRY_TOKEN, or GH_TOKEN
-    # as the workflow passes the secret), also list the token owner's
-    # repos and merge in any private ones the public list missed.
-    # With only the workflow's default GITHUB_TOKEN this adds nothing:
-    # /user/repos as the Actions bot lists no repos owned by USER, so
-    # the merge is a no-op and the public-only fallback stays intact.
+    # Public repos come from the public endpoint. With a PAT, also list
+    # the token owner's repos and merge in the private ones. With only
+    # the workflow's default token /user/repos lists nothing owned by
+    # USER (it runs as the Actions bot), so the merge is a no-op.
     all_repos = api(f"/users/{USER}/repos?per_page=100&sort=created")
     pat = os.environ.get("PROFILE_TELEMETRY_TOKEN") or os.environ.get("GH_TOKEN")
     if pat:
@@ -118,8 +105,7 @@ def collect():
             page += 1
         all_dates.extend(dates)
         if repo.get("private"):
-            # Aggregate only: never record a private repo's name,
-            # description or URL anywhere in the outputs.
+            # Aggregate only; the name is never recorded.
             private["count"] += 1
             private["commits"] += len(dates)
             continue
@@ -192,13 +178,6 @@ def activity_svg(theme_name, projects, dates, months, private):
     weekday_counts = Counter(d.strftime("%a") for d in dates)
     days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
     wmax = max([weekday_counts.get(d, 0) for d in days] + [1])
-    wbars, wx = [], 48
-    for i, day in enumerate(days):
-        count = weekday_counts.get(day, 0)
-        w = 90 * count / wmax if count else 0
-        wbars.append(
-            f'<text x="{wx}" y="{372 + i * 0}" font-size="0" fill="{t["muted"]}"></text>')
-    # weekday shown as one compact row of labelled dots/bars at bottom
     cells = []
     cx = 48
     for i, day in enumerate(days):
@@ -266,8 +245,7 @@ def stack_svg(theme_name, projects, lang_bytes, private):
             f'<text x="72" y="{y + 20}" font-size="12" fill="{t["muted"]}">{esc(desc)}</text>')
         y += 52
     if private["count"]:
-        # One aggregate row only: no private repo is ever named, and
-        # no description or link is shown for any of them.
+        # One aggregate row; no private repo is named.
         rows.append(
             f'<circle cx="56" cy="{y - 5}" r="5" fill="{t["muted"]}"/>'
             f'<text x="72" y="{y}" font-size="15" font-weight="600" fill="{t["text"]}">Private projects</text>'
@@ -340,7 +318,7 @@ def main():
         "months": [{"month": f"{y}-{m:02d}", "commits": c} for (y, m), (_, c) in zip(months, month_pairs)],
         "languages": dict(lang_bytes),
         "projects": projects,
-        # Aggregate counts only: no private repo name ever lands here.
+        # Aggregate counts only.
         "private_projects": private,
     }
     (ASSETS / "profile-telemetry.json").write_text(
