@@ -1,8 +1,8 @@
 {
   "user": "gour4v97",
-  "generated_at": "2026-12-22T12:54:19.196029+00:00",
-  "total_commits": 721,
-  "active_days": 39,
+  "generated_at": "2026-12-25T12:30:41.275352+00:00",
+  "total_commits": 732,
+  "active_days": 40,
   "months": [
     {
       "month": "2026-01",
@@ -50,20 +50,20 @@
     },
     {
       "month": "2026-12",
-      "commits": 245
+      "commits": 256
     }
   ],
   "languages": {
-    "Svelte": 369537,
+    "Svelte": 370289,
     "Rust": 7851130,
     "TypeScript": 369821,
     "CSS": 264205,
     "HTML": 567776,
-    "Python": 1708860,
+    "JavaScript": 664126,
     "PowerShell": 20410,
+    "Python": 1732546,
     "Inno Setup": 3153,
     "Batchfile": 3747,
-    "JavaScript": 663827,
     "Shell": 240291,
     "Makefile": 1144,
     "Dockerfile": 218,
@@ -78,52 +78,22 @@
   },
   "projects": [
     {
-      "name": "DropFix",
-      "description": "DropFix \u2014 hackathon prototype: voice-first civic water-leak reporting in English, Tamil & Hindi. Demo only, not a real government service.",
-      "language": "Python",
-      "languages": {
-        "Python": 207440,
-        "TypeScript": 100439,
-        "CSS": 1417,
-        "HTML": 1023
-      },
-      "commits": 44,
-      "created": "2026-11-28",
-      "pushed": "2026-12-22",
-      "url": "https://github.com/gour4v97/DropFix"
-    },
-    {
-      "name": "windowbar",
-      "description": "Windows Bar: A smart dock for Windows 10/11 in Python (PySide6): 28 live widgets, calendar, media, Stripe, screen time, glass effect. No account, no telemetry",
-      "language": "Python",
-      "languages": {
-        "Python": 459243,
-        "PowerShell": 2577,
-        "Inno Setup": 1366,
-        "Batchfile": 473
-      },
-      "commits": 302,
-      "created": "2026-11-04",
-      "pushed": "2026-12-22",
-      "url": "https://github.com/gour4v97/windowbar"
-    },
-    {
       "name": "remii",
       "description": "Voice flow ",
       "language": "Python",
       "languages": {
-        "Python": 145573,
-        "Svelte": 83702,
-        "JavaScript": 58751,
+        "Python": 169259,
+        "Svelte": 84454,
+        "JavaScript": 59050,
         "CSS": 23284,
         "TypeScript": 17909,
         "HTML": 3513,
         "Inno Setup": 1787,
         "Batchfile": 1196
       },
-      "commits": 54,
+      "commits": 65,
       "created": "2026-11-01",
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-23",
       "url": "https://github.com/gour4v97/remii"
     },
     {
@@ -203,7 +173,7 @@
     }
   ],
   "private_projects": {
-    "count": 5,
-    "commits": 60
+    "count": 7,
+    "commits": 406
   }
 }
