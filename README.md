@@ -36,13 +36,14 @@ A smart dock for Windows 10/11 with 28 live widgets (calendar, media, weather, G
 ## All repositories (auto-synced every 3 days)
 
 <!-- AUTO-REPOS:START -->
-- [remii](https://github.com/gour4v97/remii) — Voice flow  (`Python`, 65 commits, pushed 2026-12-23)
+- [agent-network](https://github.com/gour4v97/agent-network) — Public repository (`Python`, 11 commits, pushed 2026-12-28)
+- [Dock](https://github.com/gour4v97/Dock) — Public repository (`Rust`, 103 commits, pushed 2026-12-27)
+- [remii](https://github.com/gour4v97/remii) — Voice flow  (`Python`, 73 commits, pushed 2026-12-27)
+- [glasstab](https://github.com/gour4v97/glasstab) — Comet-style glassmorphism New Tab for Brave/Chrome — AI-first search, frosted glass cards, quick links, weather, deep customization. (`JavaScript`, 31 commits, pushed 2026-12-26)
 - [remi](https://github.com/gour4v97/remi) — Remi Suite — two Windows voice apps in pure Python: push-to-talk dictation and a voice-controlled browser over CDP. English/Hindi/Hinglish, fully local Whisper transcription. (`Python`, 84 commits, pushed 2026-12-22)
 - [3d-cardiovascular-risk-explorer](https://github.com/gour4v97/3d-cardiovascular-risk-explorer) — Educational ML prototype — 3D coronary viewer with FastAPI + SHAP explanations estimating CAD/LAD/LCX/RCA stenosis likelihood from 54 clinical features. Not a diagnostic device. (`Python`, 42 commits, pushed 2026-12-22)
-- [Dock](https://github.com/gour4v97/Dock) — Public repository (`Svelte`, 73 commits, pushed 2026-12-21)
 - [portfolio](https://github.com/gour4v97/portfolio) — Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub. (`HTML`, 33 commits, pushed 2026-12-21)
-- [glasstab](https://github.com/gour4v97/glasstab) — Comet-style glassmorphism New Tab for Brave/Chrome — AI-first search, frosted glass cards, quick links, weather, deep customization. (`JavaScript`, 29 commits, pushed 2026-12-21)
-- **Private repositories** — 7 repos · 406 commits (included in total activity: 732 commits)
+- **Private repositories** — 7 repos · 409 commits (included in total activity: 786 commits)
 <!-- AUTO-REPOS:END -->
 
 ## Contact

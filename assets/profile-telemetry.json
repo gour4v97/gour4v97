@@ -1,8 +1,8 @@
 {
   "user": "gour4v97",
-  "generated_at": "2026-12-25T12:30:41.275352+00:00",
-  "total_commits": 732,
-  "active_days": 40,
+  "generated_at": "2026-12-28T14:43:16.970133+00:00",
+  "total_commits": 786,
+  "active_days": 44,
   "months": [
     {
       "month": "2026-01",
@@ -50,19 +50,20 @@
     },
     {
       "month": "2026-12",
-      "commits": 256
+      "commits": 310
     }
   ],
   "languages": {
-    "Svelte": 370289,
-    "Rust": 7851130,
-    "TypeScript": 369821,
-    "CSS": 264205,
-    "HTML": 567776,
-    "JavaScript": 664126,
-    "PowerShell": 20410,
-    "Python": 1732546,
-    "Inno Setup": 3153,
+    "Python": 1873305,
+    "HTML": 583067,
+    "Rust": 7956660,
+    "Svelte": 384227,
+    "TypeScript": 452726,
+    "PowerShell": 28325,
+    "CSS": 269927,
+    "JavaScript": 675933,
+    "NSIS": 950,
+    "Inno Setup": 3300,
     "Batchfile": 3747,
     "Shell": 240291,
     "Makefile": 1144,
@@ -78,23 +79,70 @@
   },
   "projects": [
     {
+      "name": "agent-network",
+      "description": "",
+      "language": "Python",
+      "languages": {
+        "Python": 71446,
+        "HTML": 12783
+      },
+      "commits": 11,
+      "created": "2026-12-27",
+      "pushed": "2026-12-28",
+      "url": "https://github.com/gour4v97/agent-network"
+    },
+    {
+      "name": "Dock",
+      "description": "",
+      "language": "Rust",
+      "languages": {
+        "Rust": 236819,
+        "Svelte": 217171,
+        "TypeScript": 132024,
+        "PowerShell": 7915,
+        "CSS": 7272,
+        "JavaScript": 5154,
+        "HTML": 4032,
+        "NSIS": 950
+      },
+      "commits": 103,
+      "created": "2026-12-09",
+      "pushed": "2026-12-27",
+      "url": "https://github.com/gour4v97/Dock"
+    },
+    {
       "name": "remii",
       "description": "Voice flow ",
       "language": "Python",
       "languages": {
-        "Python": 169259,
-        "Svelte": 84454,
-        "JavaScript": 59050,
+        "Python": 196889,
+        "Svelte": 86297,
+        "JavaScript": 59855,
         "CSS": 23284,
         "TypeScript": 17909,
         "HTML": 3513,
-        "Inno Setup": 1787,
+        "Inno Setup": 1934,
         "Batchfile": 1196
       },
-      "commits": 65,
+      "commits": 73,
       "created": "2026-11-01",
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-27",
       "url": "https://github.com/gour4v97/remii"
+    },
+    {
+      "name": "glasstab",
+      "description": "Comet-style glassmorphism New Tab for Brave/Chrome \u2014 AI-first search, frosted glass cards, quick links, weather, deep customization.",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 522193,
+        "CSS": 207802,
+        "HTML": 18845,
+        "PowerShell": 2886
+      },
+      "commits": 31,
+      "created": "2026-11-01",
+      "pushed": "2026-12-26",
+      "url": "https://github.com/gour4v97/glasstab"
     },
     {
       "name": "remi",
@@ -129,22 +177,6 @@
       "url": "https://github.com/gour4v97/3d-cardiovascular-risk-explorer"
     },
     {
-      "name": "Dock",
-      "description": "",
-      "language": "Svelte",
-      "languages": {
-        "Svelte": 205076,
-        "Rust": 131289,
-        "TypeScript": 49119,
-        "CSS": 3637,
-        "HTML": 2157
-      },
-      "commits": 73,
-      "created": "2026-12-09",
-      "pushed": "2026-12-21",
-      "url": "https://github.com/gour4v97/Dock"
-    },
-    {
       "name": "portfolio",
       "description": "Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub.",
       "language": "HTML",
@@ -155,25 +187,10 @@
       "created": "2026-11-30",
       "pushed": "2026-12-21",
       "url": "https://github.com/gour4v97/portfolio"
-    },
-    {
-      "name": "glasstab",
-      "description": "Comet-style glassmorphism New Tab for Brave/Chrome \u2014 AI-first search, frosted glass cards, quick links, weather, deep customization.",
-      "language": "JavaScript",
-      "languages": {
-        "JavaScript": 516345,
-        "CSS": 205715,
-        "HTML": 18212,
-        "PowerShell": 2886
-      },
-      "commits": 29,
-      "created": "2026-11-01",
-      "pushed": "2026-12-21",
-      "url": "https://github.com/gour4v97/glasstab"
     }
   ],
   "private_projects": {
     "count": 7,
-    "commits": 406
+    "commits": 409
   }
 }
