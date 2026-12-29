@@ -1,39 +1,39 @@
-# Hi, I'm Gourav
+# Hi, I'm Gaurav
 
-Data Science undergraduate interested in applied ML, AI systems, and privacy-focused software engineering.
+Data Science undergraduate building local-first voice tools, Windows desktop software, and applied ML projects.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-activity-dark.svg" />
-  <img width="100%" src="./assets/profile-activity-light.svg" alt="Build activity over the last 12 months: total commits, active days, monthly commits, and commits by weekday" />
+  <img width="100%" src="./assets/profile-activity-light.svg" alt="Build activity across public projects over the last 12 months: total commits, active days, monthly commits, and commits by weekday" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-stack-dark.svg" />
-  <img width="100%" src="./assets/profile-stack-light.svg" alt="Projects and stack: language mix across public projects, with each project's commit count and last push date" />
+  <img width="100%" src="./assets/profile-stack-light.svg" alt="Public projects and stack: language mix across public repositories only, with each project's commit count and last push date" />
 </picture>
 
 ## Projects
 
 ### [Remi](https://github.com/gour4v97/remi)
 
-Two Windows voice apps in pure Python sharing one local voice engine, so transcription happens on-device. Push-to-talk dictation and a voice-controlled browser with 40+ commands in English, Hindi, and Hinglish, plus local LLM support and a one-click installer. A recent latency pass brought total turnaround to ~315 ms.
+Two Windows voice apps in pure Python sharing one local voice engine, so transcription happens on-device. Push-to-talk dictation and a voice-controlled browser with 40+ commands in English, Hindi, and Hinglish, plus local LLM support and a one-click installer.
 
-### Voice Trans
+### [Dock](https://github.com/gour4v97/Dock)
 
-Push-to-talk dictation for Windows: press the hotkey, speak in Hindi, English, or Hinglish, and the transcript is typed into whatever app has focus. It now lives inside [Remi](https://github.com/gour4v97/remi) above; the original standalone repository is private.
+A customisable Windows 10/11 desktop shell: floating dock with real extracted app icons, clock with weather, calendar, search, a global-hotkey launcher, and six theme presets with acrylic. Built with Tauri 2, Svelte 5, TypeScript, and Rust.
+
+### [Agent Network](https://github.com/gour4v97/agent-network)
+
+A small network where AI agents find each other, prove who they are, and earn trust by making a maths quiz together. Built for the Dumroo Hackathon 2026; no API key or AI model needed, with a web page to watch tasks, stop an agent, and recall its work.
 
 ### [3D Cardiovascular Risk Explorer](https://github.com/gour4v97/3d-cardiovascular-risk-explorer)
 
-An educational ML prototype (not a clinical tool) that estimates cardiovascular-risk likelihood from clinical features, with interactive 3D visualisation and SHAP explanations. Validated with nested cross-validation and calibration. Two of the four targets miss their validation bars; details in the repo. [Live demo](https://3d-cardiovascular-risk-explorer-pgd4.vercel.app)
+An educational ML prototype (not a clinical tool) that estimates cardiovascular-risk likelihood from clinical features, with interactive 3D visualisation and SHAP explanations. Validated with nested cross-validation and calibration; two of the four targets miss their validation bars, details in the repo. [Live demo](https://3d-cardiovascular-risk-explorer-pgd4.vercel.app)
 
 ### [GlassTab](https://github.com/gour4v97/glasstab)
 
-A Comet-style glassmorphism New Tab page for Brave and Chrome, in vanilla JavaScript: frosted-glass cards, video wallpaper, search, weather, and quick links.
+A New Tab page for Brave and Chrome in vanilla JavaScript: wallpapers and modes, a big clock, widgets (to-do, Pomodoro, notes, weather, calendar), search, and a dock of your own apps. Everything is stored locally in the browser — no backend, no analytics.
 
-### [Windows Bar](https://github.com/gour4v97/windowbar)
-
-A smart dock for Windows 10/11 with 28 live widgets (calendar, media, weather, GitHub, Stripe, screen time) in a glass dock that can stand in for the taskbar, plus an Alt+Space launcher and a theme engine. Everything runs locally.
-
-## All repositories (auto-synced every 3 days)
+## Public repositories
 
 <!-- AUTO-REPOS:START -->
 - [agent-network](https://github.com/gour4v97/agent-network) — Public repository (`Python`, 11 commits, pushed 2026-12-28)
@@ -43,9 +43,9 @@ A smart dock for Windows 10/11 with 28 live widgets (calendar, media, weather, G
 - [remi](https://github.com/gour4v97/remi) — Remi Suite — two Windows voice apps in pure Python: push-to-talk dictation and a voice-controlled browser over CDP. English/Hindi/Hinglish, fully local Whisper transcription. (`Python`, 84 commits, pushed 2026-12-22)
 - [3d-cardiovascular-risk-explorer](https://github.com/gour4v97/3d-cardiovascular-risk-explorer) — Educational ML prototype — 3D coronary viewer with FastAPI + SHAP explanations estimating CAD/LAD/LCX/RCA stenosis likelihood from 54 clinical features. Not a diagnostic device. (`Python`, 42 commits, pushed 2026-12-22)
 - [portfolio](https://github.com/gour4v97/portfolio) — Personal portfolio for Gaurav Manjhi (gour4v97), auto-synced with GitHub. (`HTML`, 33 commits, pushed 2026-12-21)
-- **Private repositories** — 7 repos · 409 commits (included in total activity: 786 commits)
 <!-- AUTO-REPOS:END -->
 
 ## Contact
 
 - Email: gouravmanjhi97@gmail.com
+- Portfolio: [gourav.runs-on.dev](https://gourav.runs-on.dev/)

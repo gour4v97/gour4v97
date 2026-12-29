@@ -1,8 +1,8 @@
 {
   "user": "gour4v97",
-  "generated_at": "2026-12-28T14:43:16.970133+00:00",
-  "total_commits": 786,
-  "active_days": 44,
+  "generated_at": "2026-12-29T11:36:03.579932+00:00",
+  "total_commits": 377,
+  "active_days": 35,
   "months": [
     {
       "month": "2026-01",
@@ -42,40 +42,32 @@
     },
     {
       "month": "2026-10",
-      "commits": 32
+      "commits": 31
     },
     {
       "month": "2026-11",
-      "commits": 444
+      "commits": 103
     },
     {
       "month": "2026-12",
-      "commits": 310
+      "commits": 243
     }
   ],
   "languages": {
-    "Python": 1873305,
-    "HTML": 583067,
-    "Rust": 7956660,
-    "Svelte": 384227,
-    "TypeScript": 452726,
-    "PowerShell": 28325,
-    "CSS": 269927,
-    "JavaScript": 675933,
+    "Python": 539483,
+    "HTML": 557778,
+    "Rust": 236819,
+    "Svelte": 303468,
+    "TypeScript": 149933,
+    "PowerShell": 24426,
+    "CSS": 249879,
+    "JavaScript": 587202,
     "NSIS": 950,
-    "Inno Setup": 3300,
-    "Batchfile": 3747,
-    "Shell": 240291,
+    "Inno Setup": 1934,
+    "Batchfile": 3274,
+    "Shell": 1438,
     "Makefile": 1144,
-    "Dockerfile": 218,
-    "C++": 5949674,
-    "C": 2155898,
-    "Metal": 641954,
-    "GLSL": 383781,
-    "CMake": 170991,
-    "Objective-C": 120774,
-    "QML": 14705,
-    "C#": 86644
+    "Dockerfile": 218
   },
   "projects": [
     {
@@ -188,9 +180,5 @@
       "pushed": "2026-12-21",
       "url": "https://github.com/gour4v97/portfolio"
     }
-  ],
-  "private_projects": {
-    "count": 7,
-    "commits": 409
-  }
+  ]
 }
