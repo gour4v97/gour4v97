@@ -1,8 +1,10 @@
 {
   "user": "gour4v97",
-  "generated_at": "2026-12-29T11:36:03.579932+00:00",
-  "total_commits": 377,
-  "active_days": 35,
+  "generated_at": "2026-12-29T11:44:01.126277+00:00",
+  "total_commits": 786,
+  "public_commits": 682,
+  "private_commits": 104,
+  "active_days": 44,
   "months": [
     {
       "month": "2026-01",
@@ -42,29 +44,29 @@
     },
     {
       "month": "2026-10",
-      "commits": 31
+      "commits": 32
     },
     {
       "month": "2026-11",
-      "commits": 103
+      "commits": 444
     },
     {
       "month": "2026-12",
-      "commits": 243
+      "commits": 310
     }
   ],
   "languages": {
-    "Python": 539483,
+    "Python": 1040409,
     "HTML": 557778,
     "Rust": 236819,
     "Svelte": 303468,
     "TypeScript": 149933,
-    "PowerShell": 24426,
+    "PowerShell": 27003,
     "CSS": 249879,
     "JavaScript": 587202,
     "NSIS": 950,
-    "Inno Setup": 1934,
-    "Batchfile": 3274,
+    "Inno Setup": 3300,
+    "Batchfile": 3747,
     "Shell": 1438,
     "Makefile": 1144,
     "Dockerfile": 218
@@ -101,6 +103,21 @@
       "created": "2026-12-09",
       "pushed": "2026-12-27",
       "url": "https://github.com/gour4v97/Dock"
+    },
+    {
+      "name": "windowbar",
+      "description": "Windows Bar: A smart dock for Windows 10/11 in Python (PySide6): 28 live widgets, calendar, media, Stripe, screen time, glass effect. No account, no telemetry",
+      "language": "Python",
+      "languages": {
+        "Python": 500926,
+        "PowerShell": 2577,
+        "Inno Setup": 1366,
+        "Batchfile": 473
+      },
+      "commits": 305,
+      "created": "2026-11-04",
+      "pushed": "2026-12-27",
+      "url": "https://github.com/gour4v97/windowbar"
     },
     {
       "name": "remii",

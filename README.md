@@ -38,6 +38,7 @@ A New Tab page for Brave and Chrome in vanilla JavaScript: wallpapers and modes,
 <!-- AUTO-REPOS:START -->
 - [agent-network](https://github.com/gour4v97/agent-network) — Public repository (`Python`, 11 commits, pushed 2026-12-28)
 - [Dock](https://github.com/gour4v97/Dock) — Public repository (`Rust`, 103 commits, pushed 2026-12-27)
+- [windowbar](https://github.com/gour4v97/windowbar) — Windows Bar: A smart dock for Windows 10/11 in Python (PySide6): 28 live widgets, calendar, media, Stripe, screen time, glass effect. No account, no telemetry (`Python`, 305 commits, pushed 2026-12-27)
 - [remii](https://github.com/gour4v97/remii) — Voice flow  (`Python`, 73 commits, pushed 2026-12-27)
 - [glasstab](https://github.com/gour4v97/glasstab) — Comet-style glassmorphism New Tab for Brave/Chrome — AI-first search, frosted glass cards, quick links, weather, deep customization. (`JavaScript`, 31 commits, pushed 2026-12-26)
 - [remi](https://github.com/gour4v97/remi) — Remi Suite — two Windows voice apps in pure Python: push-to-talk dictation and a voice-controlled browser over CDP. English/Hindi/Hinglish, fully local Whisper transcription. (`Python`, 84 commits, pushed 2026-12-22)
