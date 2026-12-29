@@ -5,10 +5,14 @@ Data comes from the GitHub API: commit timestamps, languages and repo
 metadata. Writes the four SVGs and profile-telemetry.json under assets/,
 and refreshes the AUTO-REPOS block in README.md.
 
-Public repositories only. Private repositories are never listed,
-counted, or included in the language mix, even when the token in the
-environment could see them: the repo list comes from the public
-endpoint and anything marked private is filtered out.
+Commit activity counts every repository, public and private: the
+activity panel shows total commits, active days and monthly/weekday
+commits across both. Everything else is public only. Private
+repositories are never named, listed, or shown as projects, and the
+language mix comes from public repositories only. Private commit
+dates are read in aggregate when a repo-scope PAT is available
+(PROFILE_TELEMETRY_TOKEN, or GH_TOKEN as the refresh workflow passes
+the secret); without one the activity falls back to public commits.
 """
 import json
 import os
@@ -46,10 +50,10 @@ THEMES = {
 
 
 def token():
-    # Only used to raise the API rate limit. Every request below hits
-    # public endpoints for public repositories, so a token that could
-    # see private repositories still cannot pull them into the output.
-    return (os.environ.get("GH_TOKEN")
+    # Accept every name the refresh workflow may pass the secret under,
+    # so a renamed secret cannot silently fall back to public-only data.
+    return (os.environ.get("PROFILE_TELEMETRY_TOKEN")
+            or os.environ.get("GH_TOKEN")
             or os.environ.get("GITHUB_TOKEN"))
 
 
@@ -64,29 +68,32 @@ def api(path):
         return json.load(resp)
 
 
+def commit_dates(name):
+    dates, page = [], 1
+    while True:
+        batch = api(f"/repos/{USER}/{name}/commits?per_page=100&page={page}")
+        if not batch:
+            break
+        for commit in batch:
+            stamp = commit["commit"]["author"]["date"]
+            dates.append(datetime.fromisoformat(stamp.replace("Z", "+00:00")))
+        if len(batch) < 100:
+            break
+        page += 1
+    return dates
+
+
 def collect():
-    # Public endpoint only, and private entries are filtered out as a
-    # second guard, so private repositories never reach any output.
-    all_repos = api(f"/users/{USER}/repos?per_page=100&sort=created")
-    repos = [r for r in all_repos
-             if not r["fork"] and not r.get("private") and r["name"] != USER]
+    # Public repos drive the project list and the language mix.
+    public = [r for r in api(f"/users/{USER}/repos?per_page=100&sort=created")
+              if not r["fork"] and not r.get("private") and r["name"] != USER]
     projects, all_dates, lang_bytes = [], [], Counter()
-    for repo in repos:
+    for repo in public:
         name = repo["name"]
         langs = api(f"/repos/{USER}/{name}/languages")
         for lang, size in langs.items():
             lang_bytes[lang] += size
-        dates, page = [], 1
-        while True:
-            batch = api(f"/repos/{USER}/{name}/commits?per_page=100&page={page}")
-            if not batch:
-                break
-            for commit in batch:
-                stamp = commit["commit"]["author"]["date"]
-                dates.append(datetime.fromisoformat(stamp.replace("Z", "+00:00")))
-            if len(batch) < 100:
-                break
-            page += 1
+        dates = commit_dates(name)
         all_dates.extend(dates)
         projects.append({
             "name": name,
@@ -99,7 +106,26 @@ def collect():
             "url": repo["html_url"],
         })
     projects.sort(key=lambda p: p["pushed"], reverse=True)
-    return projects, sorted(all_dates), lang_bytes
+    # Private repos contribute commit dates to the activity totals
+    # only: no names, no project rows, no language bytes. With only
+    # the workflow's default token /user/repos lists nothing owned by
+    # USER (it runs as the Actions bot), so this is a no-op then.
+    # NOTE: do NOT add type=... here — GitHub returns 422 when type
+    # is combined with affiliation.
+    private_commits = 0
+    if token():
+        try:
+            owned = api("/user/repos?per_page=100"
+                        "&affiliation=owner&sort=created")
+        except Exception:
+            owned = []
+        for repo in owned:
+            if (repo.get("owner", {}).get("login") == USER
+                    and repo.get("private") and not repo["fork"]):
+                dates = commit_dates(repo["name"])
+                private_commits += len(dates)
+                all_dates.extend(dates)
+    return projects, sorted(all_dates), lang_bytes, private_commits
 
 
 def esc(text):
@@ -128,13 +154,14 @@ def stat_tile(x, theme, label, value, sub=""):
             + sub_svg)
 
 
-def activity_svg(theme_name, projects, dates, months):
+def activity_svg(theme_name, projects, dates, months, private_commits):
     t = THEMES[theme_name]
     total = len(dates)
     active_days = len({d.date() for d in dates})
     latest = dates[-1].strftime("%d %b %Y") if dates else "—"
     total_projects = len(projects)
-    commit_sub = "public projects only"
+    commit_sub = ("public + private" if private_commits
+                  else "public projects only")
     max_count = max([c for _, c in months] + [1])
     bars = []
     chart_x, chart_y, chart_w, chart_h = 48, 182, 784, 138
@@ -170,14 +197,14 @@ def activity_svg(theme_name, projects, dates, months):
     height = 492
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="880" height="{height}" viewBox="0 0 880 {height}" role="img" aria-labelledby="t d">
 <title id="t">Gaurav Manjhi — build activity</title>
-<desc id="d">{total} commits across {total_projects} public projects; monthly commits for the last 12 months and commits by weekday.</desc>
+<desc id="d">{total} commits across public and private projects; monthly commits for the last 12 months and commits by weekday.</desc>
 {style_block()}
 <rect x="1" y="1" width="878" height="{height - 2}" rx="12" fill="{t['bg']}" stroke="{t['border']}"/>
 <text x="48" y="34" font-size="19" font-weight="700" fill="{t['text']}">Build activity</text>
 <text x="832" y="34" font-size="12" fill="{t['muted']}" text-anchor="end">last 12 months</text>
 {stat_tile(48, t, "Commits", str(total), commit_sub)}
 {stat_tile(268, t, "Active days", str(active_days))}
-{stat_tile(488, t, "Projects", str(total_projects))}
+{stat_tile(488, t, "Public projects", str(total_projects))}
 {stat_tile(688, t, "Latest commit", latest)}
 <line x1="48" y1="150" x2="832" y2="150" stroke="{t['grid']}"/>
 {''.join(bars)}
@@ -256,7 +283,7 @@ def update_readme(projects):
 
 
 def main():
-    projects, dates, lang_bytes = collect()
+    projects, dates, lang_bytes, private_commits = collect()
     now = datetime.now(timezone.utc)
     months, y, m = [], now.year, now.month
     for _ in range(12):
@@ -270,13 +297,16 @@ def main():
     ASSETS.mkdir(exist_ok=True)
     for theme in ("light", "dark"):
         (ASSETS / f"profile-activity-{theme}.svg").write_text(
-            activity_svg(theme, projects, dates, month_pairs), encoding="utf-8")
+            activity_svg(theme, projects, dates, month_pairs, private_commits), encoding="utf-8")
         (ASSETS / f"profile-stack-{theme}.svg").write_text(
             stack_svg(theme, projects, lang_bytes), encoding="utf-8")
     telemetry = {
         "user": USER,
         "generated_at": now.isoformat(),
         "total_commits": len(dates),
+        "public_commits": len(dates) - private_commits,
+        # Aggregate only; private repositories are never named.
+        "private_commits": private_commits,
         "active_days": len({d.date().isoformat() for d in dates}),
         "months": [{"month": f"{y}-{m:02d}", "commits": c} for (y, m), (_, c) in zip(months, month_pairs)],
         "languages": dict(lang_bytes),
@@ -285,8 +315,8 @@ def main():
     (ASSETS / "profile-telemetry.json").write_text(
         json.dumps(telemetry, indent=2), encoding="utf-8")
     update_readme(projects)
-    print(f"{len(dates)} commits across {len(projects)} public projects, "
-          f"languages={dict(lang_bytes)}")
+    print(f"{len(dates)} commits ({private_commits} private) across "
+          f"{len(projects)} public projects, languages={dict(lang_bytes)}")
 
 
 if __name__ == "__main__":

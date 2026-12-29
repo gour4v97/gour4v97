@@ -4,7 +4,7 @@ Data Science undergraduate building local-first voice tools, Windows desktop sof
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-activity-dark.svg" />
-  <img width="100%" src="./assets/profile-activity-light.svg" alt="Build activity across public projects over the last 12 months: total commits, active days, monthly commits, and commits by weekday" />
+  <img width="100%" src="./assets/profile-activity-light.svg" alt="Build activity over the last 12 months, counting commits from public and private projects: total commits, active days, monthly commits, and commits by weekday" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-stack-dark.svg" />
