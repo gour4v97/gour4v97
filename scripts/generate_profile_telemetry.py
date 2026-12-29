@@ -14,8 +14,10 @@ dates are read in aggregate when a repo-scope PAT is available
 (PROFILE_TELEMETRY_TOKEN, or GH_TOKEN as the refresh workflow passes
 the secret); without one the activity falls back to public commits.
 """
+import hashlib
 import json
 import os
+import re
 import urllib.request
 from collections import Counter
 from datetime import datetime, timezone
@@ -263,7 +265,7 @@ def stack_svg(theme_name, projects, lang_bytes):
 """
 
 
-def update_readme(projects):
+def update_readme(projects, version):
     readme = ROOT / "README.md"
     if not readme.exists():
         return
@@ -279,7 +281,14 @@ def update_readme(projects):
     block = f"{start_tag}\n" + "\n".join(lines) + f"\n{end_tag}"
     pre, rest = text.split(start_tag, 1)
     _, post = rest.split(end_tag, 1)
-    readme.write_text(pre + block + post, encoding="utf-8")
+    text = pre + block + post
+    # Cache-bust the panel images: GitHub serves README images through
+    # a cache keyed by URL, so a refreshed SVG at the same URL can
+    # keep showing the old panel. The version is a hash of the panel
+    # contents, so it changes exactly when the panels do.
+    text = re.sub(r"(assets/profile-(?:activity|stack)-(?:light|dark)\.svg)"
+                  r"(\?v=[^\"\)\s]*)?", rf"\1?v={version}", text)
+    readme.write_text(text, encoding="utf-8")
 
 
 def main():
@@ -314,7 +323,11 @@ def main():
     }
     (ASSETS / "profile-telemetry.json").write_text(
         json.dumps(telemetry, indent=2), encoding="utf-8")
-    update_readme(projects)
+    digest = hashlib.sha256()
+    for theme in ("light", "dark"):
+        for kind in ("activity", "stack"):
+            digest.update((ASSETS / f"profile-{kind}-{theme}.svg").read_bytes())
+    update_readme(projects, digest.hexdigest()[:8])
     print(f"{len(dates)} commits ({private_commits} private) across "
           f"{len(projects)} public projects, languages={dict(lang_bytes)}")
 

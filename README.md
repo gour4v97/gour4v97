@@ -3,12 +3,12 @@
 Data Science undergraduate building local-first voice tools, Windows desktop software, and applied ML projects.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-activity-dark.svg" />
-  <img width="100%" src="./assets/profile-activity-light.svg" alt="Build activity over the last 12 months, counting commits from public and private projects: total commits, active days, monthly commits, and commits by weekday" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-activity-dark.svg?v=aad744b6" />
+  <img width="100%" src="./assets/profile-activity-light.svg?v=aad744b6" alt="Build activity over the last 12 months, counting commits from public and private projects: total commits, active days, monthly commits, and commits by weekday" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-stack-dark.svg" />
-  <img width="100%" src="./assets/profile-stack-light.svg" alt="Public projects and stack: language mix across public repositories only, with each project's commit count and last push date" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-stack-dark.svg?v=aad744b6" />
+  <img width="100%" src="./assets/profile-stack-light.svg?v=aad744b6" alt="Public projects and stack: language mix across public repositories only, with each project's commit count and last push date" />
 </picture>
 
 ## Projects
